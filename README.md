@@ -32,8 +32,8 @@ MIT License (see LICENSE in this repository)
 Clone the repository:
 
 ```bash
-git clone https://github.com/ozmerensky/sonic-stream.git
-cd sonic-stream
+git clone https://github.com/ozmerensky/SONIC-STREAM.git
+cd SONIC-STREAM
 ```
 
 ## Setup
@@ -90,8 +90,9 @@ GitHub Actions validate every change with automated tests. The pipeline ensures:
 - `src/pages/` — route-driven page components
 - `tests/` — Playwright end-to-end test definitions
 
-## AI Workflow Detail:
-Utilized AI to optimize React 19 concurrent features and audio lifecycle management, while using Playwright's AI-assisted selectors to ensure resilient E2E tests. The AI helped identify potential edge cases in audio state transitions and UI interactions, leading to a more robust implementation and test suite. 
+## AI-Assisted Engineering & Validation
+
+Used AI to review React 19 audio lifecycle edge cases and asynchronous state transitions, and to review and refine Playwright Page Object selectors and user flows against timing-related flakiness.
 
 ## Notes
 
